@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.13.4](https://github.com/spokvulcan/poker-planning/compare/agilekit-v2.13.3...agilekit-v2.13.4) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump next from 16.4.0 to 16.4.6 ([#449](https://github.com/spokvulcan/poker-planning/issues/449)) ([16934da](https://github.com/spokvulcan/poker-planning/commit/16934dad8af8a9e5879faaab4b40f6fe389b5c0c))
+* **deps:** refresh the lockfile ([#448](https://github.com/spokvulcan/poker-planning/issues/448)) ([116e185](https://github.com/spokvulcan/poker-planning/commit/116e1850b6b5b3c3d7be09634a31cbf0a98b0007))
+* **deps:** refresh the lockfile ([#452](https://github.com/spokvulcan/poker-planning/issues/452)) ([7111082](https://github.com/spokvulcan/poker-planning/commit/71110824ff5ead451df4c1f812bb78ad8a6115cf))
+* **deps:** refresh the lockfile ([#453](https://github.com/spokvulcan/poker-planning/issues/453)) ([180e8a8](https://github.com/spokvulcan/poker-planning/commit/180e8a8b214953420419532154728c640514510f))
+* **deps:** refresh the lockfile ([#454](https://github.com/spokvulcan/poker-planning/issues/454)) ([8460d5b](https://github.com/spokvulcan/poker-planning/commit/8460d5b986947836f5df83980c589b15289f2a3a))
+
 ## [2.13.3](https://github.com/spokvulcan/poker-planning/compare/agilekit-v2.13.2...agilekit-v2.13.3) (2026-10-28)
 
 
